@@ -1,0 +1,3 @@
+Welcome to the we-the-party wiki!
+
+More to come...
