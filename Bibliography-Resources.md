@@ -10,3 +10,10 @@
 * https://flask.palletsprojects.com/en/2.2.x/debugging/
 * https://stackoverflow.com/a/54956419
 * https://docs.python-guide.org/writing/structure/
+* https://dev.to/codemouse92/dead-simple-python-project-structure-and-imports-38c6
+* https://towardsdatascience.com/the-good-way-to-structure-a-python-project-d914f27dfcc9
+* https://stackoverflow.com/a/610923
+* http://web.archive.org/web/20070929122422/http://mail.python.org/pipermail/python-list/2003-May/205182.html
+* https://blog.miguelgrinberg.com/post/the-ultimate-guide-to-python-decorators-part-iii-decorators-with-arguments
+* https://www.geeksforgeeks.org/error-handling-in-python-using-decorators/
+* https://realpython.com/primer-on-python-decorators/
