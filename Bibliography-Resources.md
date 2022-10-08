@@ -17,3 +17,5 @@
 * https://blog.miguelgrinberg.com/post/the-ultimate-guide-to-python-decorators-part-iii-decorators-with-arguments
 * https://www.geeksforgeeks.org/error-handling-in-python-using-decorators/
 * https://realpython.com/primer-on-python-decorators/
+* https://stackoverflow.com/a/62565596
+* https://peps.python.org/pep-0257/
