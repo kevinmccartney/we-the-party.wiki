@@ -22,3 +22,4 @@
 * https://stackoverflow.com/a/63600600
 * https://stackoverflow.com/a/49955266
 * https://www.geeksforgeeks.org/python-list-slicing/
+* https://stackoverflow.com/a/773472
