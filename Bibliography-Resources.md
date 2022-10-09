@@ -23,3 +23,7 @@
 * https://stackoverflow.com/a/49955266
 * https://www.geeksforgeeks.org/python-list-slicing/
 * https://stackoverflow.com/a/773472
+* https://docs.python.org/3/library/typing.html#typing.Literal
+* https://adamj.eu/tech/2022/01/05/how-to-make-immutable-dict-in-python/
+* https://peps.python.org/pep-0526/#global-and-local-variable-annotations
+* https://stackoverflow.com/a/51294709
