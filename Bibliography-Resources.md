@@ -19,3 +19,6 @@
 * https://realpython.com/primer-on-python-decorators/
 * https://stackoverflow.com/a/62565596
 * https://peps.python.org/pep-0257/
+* https://stackoverflow.com/a/63600600
+* https://stackoverflow.com/a/49955266
+* https://www.geeksforgeeks.org/python-list-slicing/
