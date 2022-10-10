@@ -27,3 +27,5 @@
 * https://adamj.eu/tech/2022/01/05/how-to-make-immutable-dict-in-python/
 * https://peps.python.org/pep-0526/#global-and-local-variable-annotations
 * https://stackoverflow.com/a/51294709
+* https://peps.python.org/pep-0612/
+* https://stackoverflow.com/questions/68023486/typing-a-decorator-that-accepts-arguments-via-paramspec-pep-612-python-3-10
