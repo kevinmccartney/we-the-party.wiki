@@ -29,3 +29,6 @@
 * https://stackoverflow.com/a/51294709
 * https://peps.python.org/pep-0612/
 * https://stackoverflow.com/questions/68023486/typing-a-decorator-that-accepts-arguments-via-paramspec-pep-612-python-3-10
+* https://docs.python.org/3/library/typing.html#typing.cast
+* https://tedboy.github.io/flask/quickstart/quickstart9.html
+* https://github.com/pydantic/pydantic/issues/2494
