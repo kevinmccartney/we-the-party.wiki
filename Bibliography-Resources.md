@@ -32,3 +32,4 @@
 * https://docs.python.org/3/library/typing.html#typing.cast
 * https://tedboy.github.io/flask/quickstart/quickstart9.html
 * https://github.com/pydantic/pydantic/issues/2494
+* https://stackoverflow.com/a/65630294
