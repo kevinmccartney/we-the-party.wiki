@@ -51,3 +51,5 @@
 * http://rtomayko.github.io/ronn/ronn.1.html
 * https://docs.brew.sh/Analytics
 * https://askubuntu.com/questions/14284/why-is-a-virtual-terminal-virtual-and-what-why-where-is-the-real-terminal
+* https://unix.stackexchange.com/questions/4126/what-is-the-exact-difference-between-a-terminal-a-shell-a-tty-and-a-con/4132#4132
+* https://devcenter.heroku.com/articles/cli-style-guide
