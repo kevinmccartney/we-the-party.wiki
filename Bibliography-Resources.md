@@ -38,3 +38,16 @@
 * https://stackoverflow.com/a/65630294
 * https://pydantic-docs.helpmanual.io/usage/dataclasses/#json-dumping
 * https://medium.com/opendoor-labs/our-python-monorepo-d34028f2b6fa
+* https://books.agiliq.com/projects/essential-python-tools/en/latest/linters.html
+* https://smirnov-am.github.io/python-linters-for-better-code-quality/
+* https://github.com/microsoft/presidio/issues/317#issuecomment-620715678
+* https://github.com/DmytroLitvinov/awesome-flake8-extensions
+* https://en.wikipedia.org/wiki/Marshalling_(computer_science)
+* https://medium.com/opendoor-labs/our-python-monorepo-d34028f2b6fa
+* https://sam.hooke.me/note/2019/01/call-python-script-from-pylint-init-hook/#pylintrc
+* https://docs.google.com/document/d/1moQfNcEIttsk6vYanNKIy3ZuK53hQUFq1b1r0rmsYVg/edit#heading=h.92om68ac679y
+* https://medium.com/@jdxcode/12-factor-cli-apps-dd3c227a0e46
+* https://clig.dev/
+* http://rtomayko.github.io/ronn/ronn.1.html
+* https://docs.brew.sh/Analytics
+* https://askubuntu.com/questions/14284/why-is-a-virtual-terminal-virtual-and-what-why-where-is-the-real-terminal
