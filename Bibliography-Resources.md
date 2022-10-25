@@ -1,6 +1,11 @@
 # To Read
 - https://meta.pycqa.org/history.html
 - https://pubs.opengroup.org/onlinepubs/009695399/basedefs/xbd_chap08.html
+- https://opensource.com/article/17/6/bash-parameter-expansion
+- https://levelup.gitconnected.com/continuous-deploys-with-bazel-github-actions-c508676678e8
+- https://marketplace.visualstudio.com/items?itemName=BazelBuild.vscode-bazel
+- https://stackoverflow.com/a/59136973
+- https://stackoverflow.com/a/29562085
 
 # Computer Science
 - https://en.wikipedia.org/wiki/Marshalling_(computer_science)
@@ -66,3 +71,5 @@ CLIs
 * https://www.howtogeek.com/444596/how-to-change-the-default-shell-to-bash-in-macos-catalina/
 * https://stackoverflow.com/a/16844327
 * https://stackoverflow.com/a/25535532
+- https://unix.stackexchange.com/a/225183
+- https://askubuntu.com/a/425990
