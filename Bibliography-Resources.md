@@ -1,8 +1,15 @@
-### Software Design
+# To Read
+- https://meta.pycqa.org/history.html
+- https://pubs.opengroup.org/onlinepubs/009695399/basedefs/xbd_chap08.html
+
+# Computer Science
+- https://en.wikipedia.org/wiki/Marshalling_(computer_science)
+
+# Software Design
 * https://www.techtarget.com/searchsoftwarequality/tip/Fix-spaghetti-code-and-other-pasta-theory-antipatterns#:~:text=Ravioli%20code%20is%20metaphor%20for,ravioli%20codebase%20is%20well%2Dstructured.
 
-## Read
-- https://meta.pycqa.org/history.html
+# Bazel
+* https://docs.google.com/document/d/1moQfNcEIttsk6vYanNKIy3ZuK53hQUFq1b1r0rmsYVg/edit#heading=h.92om68ac679y
 
 ### Python
 * https://mitelman.engineering/blog/python-best-practice/automating-python-best-practices-for-a-new-project/#how-to-set-python-version-per-project
@@ -42,10 +49,10 @@
 * https://smirnov-am.github.io/python-linters-for-better-code-quality/
 * https://github.com/microsoft/presidio/issues/317#issuecomment-620715678
 * https://github.com/DmytroLitvinov/awesome-flake8-extensions
-* https://en.wikipedia.org/wiki/Marshalling_(computer_science)
 * https://medium.com/opendoor-labs/our-python-monorepo-d34028f2b6fa
 * https://sam.hooke.me/note/2019/01/call-python-script-from-pylint-init-hook/#pylintrc
-* https://docs.google.com/document/d/1moQfNcEIttsk6vYanNKIy3ZuK53hQUFq1b1r0rmsYVg/edit#heading=h.92om68ac679y
+
+CLIs
 * https://medium.com/@jdxcode/12-factor-cli-apps-dd3c227a0e46
 * https://clig.dev/
 * http://rtomayko.github.io/ronn/ronn.1.html
@@ -53,3 +60,9 @@
 * https://askubuntu.com/questions/14284/why-is-a-virtual-terminal-virtual-and-what-why-where-is-the-real-terminal
 * https://unix.stackexchange.com/questions/4126/what-is-the-exact-difference-between-a-terminal-a-shell-a-tty-and-a-con/4132#4132
 * https://devcenter.heroku.com/articles/cli-style-guide
+
+# Provisioning Script
+* https://unix.stackexchange.com/questions/597500/what-is-the-meaning-of-set-e-o-pipefail
+* https://www.howtogeek.com/444596/how-to-change-the-default-shell-to-bash-in-macos-catalina/
+* https://stackoverflow.com/a/16844327
+* https://stackoverflow.com/a/25535532
