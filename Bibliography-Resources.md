@@ -6,9 +6,16 @@
 - https://marketplace.visualstudio.com/items?itemName=BazelBuild.vscode-bazel
 - https://stackoverflow.com/a/59136973
 - https://stackoverflow.com/a/29562085
+- https://github.com/PyCQA/isort/blob/main/docs/configuration/options.md
+- https://blog.daftcode.pl/covariance-contravariance-and-invariance-the-ultimate-python-guide-8fabc0c24278
+- https://pavolkutaj.medium.com/python-pytest-ptw-watch-mode-and-setting-up-unit-testing-for-python-8be927800c37
+- https://github.com/PyCQA/isort/blob/main/docs/configuration/options.md
+- https://bazel.build/install/bazelisk
+- https://unix.stackexchange.com/questions/463034/bash-throws-error-line-8-1-unbound-variable
 
 # Computer Science
 - https://en.wikipedia.org/wiki/Marshalling_(computer_science)
+- https://stackoverflow.com/a/1077421
 
 # Software Design
 * https://www.techtarget.com/searchsoftwarequality/tip/Fix-spaghetti-code-and-other-pasta-theory-antipatterns#:~:text=Ravioli%20code%20is%20metaphor%20for,ravioli%20codebase%20is%20well%2Dstructured.
@@ -57,7 +64,7 @@
 * https://medium.com/opendoor-labs/our-python-monorepo-d34028f2b6fa
 * https://sam.hooke.me/note/2019/01/call-python-script-from-pylint-init-hook/#pylintrc
 
-CLIs
+# CLIs
 * https://medium.com/@jdxcode/12-factor-cli-apps-dd3c227a0e46
 * https://clig.dev/
 * http://rtomayko.github.io/ronn/ronn.1.html
@@ -66,10 +73,15 @@ CLIs
 * https://unix.stackexchange.com/questions/4126/what-is-the-exact-difference-between-a-terminal-a-shell-a-tty-and-a-con/4132#4132
 * https://devcenter.heroku.com/articles/cli-style-guide
 
-# Provisioning Script
+# Bash/Provisioning Script
 * https://unix.stackexchange.com/questions/597500/what-is-the-meaning-of-set-e-o-pipefail
 * https://www.howtogeek.com/444596/how-to-change-the-default-shell-to-bash-in-macos-catalina/
 * https://stackoverflow.com/a/16844327
 * https://stackoverflow.com/a/25535532
 - https://unix.stackexchange.com/a/225183
 - https://askubuntu.com/a/425990
+- https://kapeli.com/cheat_sheets/Bash_Test_Operators.docset/Contents/Resources/Documents/index
+- https://linuxconfig.org/how-to-use-arrays-in-bash-script
+
+# Developer Tooling
+- https://starship.rs/
